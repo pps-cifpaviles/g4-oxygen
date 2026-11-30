@@ -1,0 +1,1151 @@
+{
+  "version": "2.6.2",
+  "summary": {
+    "title": "Oxygen - Grupo 4",
+    "owner": "Grupo 4",
+    "description": "Oxygen8: frontend React (nginx) + API Node/Express + MongoDB, desplegado con Docker Compose",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [
+      {
+        "name": "Daniel García Miyares"
+      },
+      {
+        "name": "Diego García González"
+      },
+      {
+        "name": "Guillermo Sobrino Rodríguez"
+      },
+      {
+        "name": "Izan Prendes García"
+      },
+      {
+        "name": "Victor Menendez Mata"
+      }
+    ],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "Diagrama STRIDE",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [
+          {
+            "position": {
+              "x": 300,
+              "y": 40
+            },
+            "size": {
+              "width": 640,
+              "height": 480
+            },
+            "attrs": {
+              "text": {
+                "text": "Equipo con Docker (VM del aula)"
+              },
+              "body": {
+                "strokeWidth": 2,
+                "strokeDasharray": "6 4",
+                "stroke": "#cc0000"
+              },
+              "headerText": {
+                "text": "Equipo con Docker (VM del aula)"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": 0,
+            "id": "2c2d885b-6ed0-47c3-9d9c-71f38172e4f2",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Equipo con Docker (VM del aula)",
+              "description": "Todo lo que corre en Docker Compose; publica 3000 (web) y 8000 (API) en 0.0.0.0",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "containedElements": [
+                "95459f5c-0b37-4421-b4f9-5069e7f2e1d2",
+                "91163e6a-8d11-4564-a41a-3e0e06ae0090",
+                "29b8b9d5-5ac1-4f68-887a-356ac7556f70",
+                "c385ae5f-ea72-43b4-8012-30ff7362a166"
+              ],
+              "crossingFlows": [
+                "9219da53-cc6c-4ea8-b634-e6090da83bb5",
+                "5521ca09-58a6-4293-9cad-d1de329b0894",
+                "d6851080-01dc-43e0-b6d9-35aad0a3fb3d",
+                "f0e36ab9-41a7-43d1-8c3a-00d3bf6e5cea"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 670,
+              "y": 290
+            },
+            "size": {
+              "width": 250,
+              "height": 210
+            },
+            "attrs": {
+              "text": {
+                "text": "Red interna de Compose"
+              },
+              "body": {
+                "strokeWidth": 2,
+                "strokeDasharray": "6 4",
+                "stroke": "#cc0000"
+              },
+              "headerText": {
+                "text": "Red interna de Compose"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": 0,
+            "id": "95459f5c-0b37-4421-b4f9-5069e7f2e1d2",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Red interna de Compose",
+              "description": "MongoDB solo es alcanzable desde la API; no publica el puerto 27017",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "containedElements": [
+                "c385ae5f-ea72-43b4-8012-30ff7362a166"
+              ],
+              "crossingFlows": [
+                "da55594f-25d6-4c37-ab42-3478f03d5633",
+                "f0e36ab9-41a7-43d1-8c3a-00d3bf6e5cea"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 30,
+              "y": 80
+            },
+            "size": {
+              "width": 170,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Usuario (navegador)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "8a558ab3-6c09-4448-ac01-4fe260f0cccb"
+                },
+                {
+                  "group": "right",
+                  "id": "0dd65067-0a8f-4bad-87c3-4db24413d4f8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "466bc498-71af-4244-a680-73a8b34f931b"
+                },
+                {
+                  "group": "left",
+                  "id": "c7c4b4d0-b5b2-41cc-9b8f-37bc44369d9c"
+                }
+              ]
+            },
+            "id": "bebba583-a40a-44a4-a9d9-64c9ef993ba9",
+            "data": {
+              "name": "Usuario (navegador)",
+              "description": "Persona con ordenador en la red de clase",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "threats": [],
+              "providesAuthentication": false,
+              "type": "tm.Actor"
+            }
+          },
+          {
+            "position": {
+              "x": 30,
+              "y": 355
+            },
+            "size": {
+              "width": 170,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "App Oxygen"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "8a628303-01d2-42c6-8164-6dbe8e64c53e"
+                },
+                {
+                  "group": "right",
+                  "id": "4eeee2c8-c526-40a4-b721-3a8bad32bb96"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d07e35dd-3028-423e-bc3a-60708e2b3076"
+                },
+                {
+                  "group": "left",
+                  "id": "eaf84dec-331e-4b23-a412-958d94b9499a"
+                }
+              ]
+            },
+            "id": "43f14477-db0a-4ecd-9d5c-1f1dd365f42f",
+            "data": {
+              "name": "App Oxygen",
+              "description": "Cliente que consume la API",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "threats": [],
+              "providesAuthentication": false,
+              "type": "tm.Actor"
+            }
+          },
+          {
+            "position": {
+              "x": 470,
+              "y": 80
+            },
+            "size": {
+              "width": 170,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend \nReact (nginx)"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "b87646c5-553c-4f85-9584-2943ebd99353"
+                },
+                {
+                  "group": "right",
+                  "id": "9e1549d5-0dd3-4708-83b3-c481bc3b6a18"
+                },
+                {
+                  "group": "bottom",
+                  "id": "88d2e5bc-6cc7-4e27-a86d-453a4a3b85f6"
+                },
+                {
+                  "group": "left",
+                  "id": "bea23546-497e-4c2c-bbed-a87f645463cd"
+                }
+              ]
+            },
+            "id": "91163e6a-8d11-4564-a41a-3e0e06ae0090",
+            "data": {
+              "name": "Frontend \nReact (nginx)",
+              "description": "React 18.3.1 sobre nginx, escucha 8080 interno y se publica en 3000",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "threats": [
+                {
+                  "id": "95a20759-ba22-4653-a742-319a950672cf",
+                  "title": "Token JWT legible desde JavaScript",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Un atacante que consiga inyectar JavaScript (XSS) puede leer el token JWT en el frontend porque se guarda en sessionStorage, accesible desde cualquier script de la página, lo que provoca el robo de la sesión durante la hora que vale el token.",
+                  "mitigation": "Implementar una política Content-Security-Policy (CSP) para restringir la ejecución de scripts no autorizados. Evitar el uso de dangerouslySetInnerHTML y sanitizar cualquier contenido HTML proporcionado por el usuario para prevenir ataques XSS. Almacenar el JWT en una cookie con las opciones HttpOnly, Secure y SameSite para impedir su lectura desde JavaScript y reducir el riesgo de robo de sesión. Reducir el tiempo de expiración del token y utilizar mecanismos de renovación y revocación de sesiones.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": "Prob. 5,62 (Medio) · Impacto 4,62 (Medio) → Media"
+                }
+              ],
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true,
+              "privilegeLevel": "No root (nginx)",
+              "type": "tm.Process",
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 390,
+              "y": 355
+            },
+            "size": {
+              "width": 170,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "API Express \n(Node 22)"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e4538570-c266-4dca-a01f-27a5a2c37466"
+                },
+                {
+                  "group": "right",
+                  "id": "78667b4e-c89a-4d4c-aab6-32d2ac971ec5"
+                },
+                {
+                  "group": "bottom",
+                  "id": "65d87b48-a2a4-4f1f-8501-25c4c4434579"
+                },
+                {
+                  "group": "left",
+                  "id": "9b815e04-7184-44a8-a544-03af31521983"
+                }
+              ]
+            },
+            "id": "29b8b9d5-5ac1-4f68-887a-356ac7556f70",
+            "data": {
+              "name": "API Express \n(Node 22)",
+              "description": "Node 22 + Express 5, escucha 8000, JWT de 1 h",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "threats": [
+                {
+                  "id": "de474b7b-68fa-4bf8-a345-3e3958cf8ee7",
+                  "title": "Falsificación de JWT con el secreto filtrado",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "Un atacante con acceso al fichero .env puede firmar tokens JWT de cualquier usuario en la API porque JWT_SECRET_KEY está en texto plano en el disco del equipo, lo que provoca que se haga pasar por otra persona sin conocer su contraseña.",
+                  "mitigation": "Secreto generado con openssl rand -hex 32. No subirlo al repo (comprobado con git status), secreto distinto por entorno.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": "Prob. 4,38 (Medio) · Impacto 4,88 (Medio) → Media"
+                },
+                {
+                  "id": "9efaab54-9b8f-45d0-a452-b4a70441e323",
+                  "title": "Logs sin identidad y efímeros",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Repudiation",
+                  "description": "Un atacante puede borrar actividades y destruir después la evidencia con docker compose down en la API porque los logs solo van al driver local de Docker y no incluyen usuario ni IP, lo que provoca que no se pueda demostrar quién hizo cada acción.",
+                  "mitigation": "Registrar userId, IP, método y ruta en cada petición y enviarlos fuera del contenedor.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": "Prob. 6,12 (Alto) · Impacto 3,50 (Medio) → Alta"
+                },
+                {
+                  "id": "a1ad7437-7385-48b2-8b72-04d8c980415a",
+                  "title": "Registro masivo de usuarios",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Un script puede crear miles de cuentas con POST /users/addUser en la API porque el registro es público y no hay límite de peticiones ni captcha, lo que provoca que se llene la colección de usuarios en MongoDB.",
+                  "mitigation": "express-rate-limit en /users/addUser y /auth/login, límite de tamaño del body, validación de campos y captcha o verificación de correo.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": "Prob. 6,25 (Alto) · Impacto 3,25 (Medio) → Alta"
+                },
+                {
+                  "id": "0b065c39-a700-42ec-a613-d05ae5f28425",
+                  "title": "Borrado de actividades ajenas sin token",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Elevation of privilege",
+                  "description": "Un usuario anónimo puede borrar actividades de otro usuario en la API porque DELETE /activities/deleteActivity/userId/:userId/activityId/:activityId no exige token ni comprueba que el userId sea el del solicitante, lo que provoca la pérdida de datos de otras personas.",
+                  "mitigation": "Aplicar el middleware protect a todas las rutas de /activities y tomar el userId del token, nunca de la URL. Test de autorización que devuelva 401/403.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": "Prob. 5,88 (Medio) · Impacto 4,12 (Medio) → Media"
+                },
+                {
+                  "id": "c6101ca0-27e2-48e1-8571-2276f583a177",
+                  "title": "API con privilegios excesivos en MongoDB",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Un atacante que consiga ejecutar código en la API puede leer o borrar cualquier base de datos de MongoDB porque la API usa el usuario MONGODB_USER creado en el arranque, que puede tener rol de administrador en lugar de permisos mínimos, lo que provoca el control total de los datos.",
+                  "mitigation": "Verificar los roles en docker/mongo-init. Crear un usuario de aplicación con rol readWrite solo sobre la base de Oxygen y comprobar con db.getUser().",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": "Prob. 4,25 (Medio) · Impacto 6,25 (Alto) → Alta"
+                },
+                {
+                  "id": "53582b10-ae98-4af7-bb1b-ea7585e53cfc",
+                  "title": "Token reutilizable tras cerrar sesión",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "Un atacante que robe un token puede seguir usándolo durante 1 hora en la API porque /auth/logout no invalida el JWT (no hay lista de revocación), lo que provoca que se suplante al usuario aunque haya cerrado sesión.",
+                  "mitigation": "Reducir JWT_EXPIRE_TIME, usar refresh tokens con lista de revocación o un identificador de sesión (jti) comprobado en cada petición.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": "Prob. 5,50 (Medio) · Impacto 4,25 (Medio) → Media"
+                }
+              ],
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": true,
+              "privilegeLevel": "No root (uid 1000)",
+              "type": "tm.Process",
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 2,
+                "elevationOfPrivilege": 1
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 700,
+              "y": 365
+            },
+            "size": {
+              "width": 190,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "MongoDB 7"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "9a949e95-caf7-4390-b7e1-b1c39cf3f1db"
+                },
+                {
+                  "group": "right",
+                  "id": "3ed8b090-21df-407c-b180-0b43e77a486c"
+                },
+                {
+                  "group": "bottom",
+                  "id": "7e460353-132d-4b24-a87a-77782e688ddb"
+                },
+                {
+                  "group": "left",
+                  "id": "836cff33-e7b3-4713-82e3-b771c05650b7"
+                }
+              ]
+            },
+            "id": "c385ae5f-ea72-43b4-8012-30ff7362a166",
+            "data": {
+              "name": "MongoDB 7",
+              "description": "Volumen g4a2-oxygen_mongo-data en /data/db; usuario/clave en .env",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "threats": [],
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": true,
+              "storesInventory": false,
+              "type": "tm.Store"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Login, JWT y actividades",
+              "description": "POST /auth/login, token en sessionStorage",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP (8000)",
+              "threats": [
+                {
+                  "id": "97a48071-5ece-44f9-97d1-e3fe94a9e792",
+                  "title": "API publicada en 0.0.0.0:8000 sin proxy",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Information disclosure",
+                  "description": "Un alumno de la red del aula puede llamar directamente a la API en el flujo 2 porque el puerto 8000 se publica en todas las interfaces (0.0.0.0) sin proxy ni filtrado delante, lo que provoca que cualquier equipo de la red pueda probar rutas y enumerar datos sin pasar por el frontend.",
+                  "mitigation": "Publicar en 127.0.0.1:8000 o poner la API detrás de un reverse proxy con TLS y rate limit; firewall en la VM.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": "Prob. 5,75 (Medio) · Impacto 2,50 (Bajo) → Baja"
+                }
+              ],
+              "trustBoundaryIds": [
+                "2c2d885b-6ed0-47c3-9d9c-71f38172e4f2"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Login, JWT y actividades"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "9219da53-cc6c-4ea8-b634-e6090da83bb5",
+            "visible": true,
+            "source": {
+              "cell": "bebba583-a40a-44a4-a9d9-64c9ef993ba9"
+            },
+            "target": {
+              "cell": "29b8b9d5-5ac1-4f68-887a-356ac7556f70"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Consultas Mongoose",
+              "description": "Usuarios, actividades y tipos de transporte",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "MongoDB sobre TCP (27017)",
+              "threats": [],
+              "trustBoundaryIds": [
+                "95459f5c-0b37-4421-b4f9-5069e7f2e1d2"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Consultas Mongoose"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "da55594f-25d6-4c37-ab42-3478f03d5633",
+            "visible": true,
+            "source": {
+              "cell": "29b8b9d5-5ac1-4f68-887a-356ac7556f70"
+            },
+            "target": {
+              "cell": "c385ae5f-ea72-43b4-8012-30ff7362a166"
+            },
+            "vertices": [
+              {
+                "x": 590,
+                "y": 450
+              },
+              {
+                "x": 600,
+                "y": 450
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Carga de la página",
+              "description": "Descarga del JavaScript de React",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP (3000→8080)",
+              "threats": [
+                {
+                  "id": "f20bbc4b-8986-4b8b-98df-05bbbcdf5866",
+                  "title": "Frontend modificable en tránsito (HTTP)",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Un alumno de la misma red del aula puede modificar el JavaScript del frontend.\nPorque se manda por HTTP en el puerto 3000 sin TLS (Transport Layer Security) ni integridad, lo que provoca que el navegador ejecute código malicioso que roba credenciales.",
+                  "mitigation": "Servir la web por HTTPS, añadir cabecera Content-Security-Policy y HSTS, y aislar la red del aula.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": "Prob. 5,38 (Medio) · Impacto 5,12 (Medio) → Media"
+                }
+              ],
+              "trustBoundaryIds": [
+                "2c2d885b-6ed0-47c3-9d9c-71f38172e4f2"
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "Carga de la página"
+            ],
+            "id": "5521ca09-58a6-4293-9cad-d1de329b0894",
+            "visible": true,
+            "source": {
+              "cell": "bebba583-a40a-44a4-a9d9-64c9ef993ba9"
+            },
+            "target": {
+              "cell": "91163e6a-8d11-4564-a41a-3e0e06ae0090"
+            },
+            "vertices": [
+              {
+                "x": 440,
+                "y": 120
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Llamadas de la app móvil",
+              "description": "La app llama a la API",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP (8000)",
+              "threats": [],
+              "trustBoundaryIds": [
+                "2c2d885b-6ed0-47c3-9d9c-71f38172e4f2"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Llamadas de la app móvil"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "d6851080-01dc-43e0-b6d9-35aad0a3fb3d",
+            "visible": true,
+            "source": {
+              "cell": "43f14477-db0a-4ecd-9d5c-1f1dd365f42f"
+            },
+            "target": {
+              "cell": "29b8b9d5-5ac1-4f68-887a-356ac7556f70",
+              "port": "9b815e04-7184-44a8-a544-03af31521983"
+            },
+            "vertices": [
+              {
+                "x": 300,
+                "y": 395
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "2c2d885b-6ed0-47c3-9d9c-71f38172e4f2",
+                "95459f5c-0b37-4421-b4f9-5069e7f2e1d2"
+              ]
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "f0e36ab9-41a7-43d1-8c3a-00d3bf6e5cea",
+            "source": {
+              "cell": "c385ae5f-ea72-43b4-8012-30ff7362a166",
+              "port": "9a949e95-caf7-4390-b7e1-b1c39cf3f1db"
+            },
+            "target": {
+              "x": 790,
+              "y": 370
+            },
+            "vertices": []
+          }
+        ],
+        "description": "DFD de la aplicación en el aula, con fronteras de confianza y amenazas STRIDE"
+      }
+    ],
+    "diagramTop": 2,
+    "reviewer": "",
+    "threatTop": 9
+  }
+}
