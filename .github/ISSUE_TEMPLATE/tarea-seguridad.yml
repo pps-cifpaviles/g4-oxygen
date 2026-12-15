@@ -1,0 +1,122 @@
+name: Tarea de seguridad
+description: Una acción del análisis de amenazas (OX-01, WP-01, JS-01…) convertida en tarea de código
+title: "[OX-00] "
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rellena una tarea por cada acción de la hoja «Acciones» del análisis de amenazas.
+        El título empieza por el código de la acción, por ejemplo: `[OX-01] Proteger las rutas de actividades`.
+
+  - type: input
+    id: codigo
+    attributes:
+      label: Código de la acción
+      description: El de la hoja «Acciones» del análisis de riesgo
+      placeholder: OX-01
+    validations:
+      required: true
+
+  - type: dropdown
+    id: aplicacion
+    attributes:
+      label: Aplicación
+      options:
+        - Oxygen
+        - WordPress
+        - Juice Shop
+    validations:
+      required: true
+
+  - type: textarea
+    id: amenazas
+    attributes:
+      label: Amenazas que resuelve
+      description: Grupo, número y letra STRIDE de cada amenaza del modelo (Threat Dragon)
+      placeholder: |
+        - G1 n.º 9 (E) Rutas de la api sin control de acceso
+        - G3 n.º 1 (T) Borrado de actividades ajenas sin token
+    validations:
+      required: true
+
+  - type: textarea
+    id: frase
+    attributes:
+      label: La amenaza en una frase
+      description: Un [quién] puede [qué] en [elemento] porque [debilidad], lo que provoca [consecuencia]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: riesgo
+    attributes:
+      label: Riesgo
+      description: El nivel de la matriz probabilidad × impacto
+      options:
+        - Crítico
+        - Alto
+        - Medio
+        - Bajo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: esfuerzo
+    attributes:
+      label: Esfuerzo
+      options:
+        - S · un ajuste o pocas líneas
+        - M · código en varios sitios o una pieza nueva
+        - L · cambio de arquitectura o de infraestructura
+    validations:
+      required: true
+
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Decisión
+      options:
+        - Ahora
+        - Planificar
+        - Aceptar y documentar
+    validations:
+      required: true
+
+  - type: textarea
+    id: cambio
+    attributes:
+      label: Qué hay que cambiar
+      description: Ficheros y funciones afectados, y el cambio concreto
+      placeholder: |
+        - Oxygen8Service/src/routes/ActivityRoute.js: añadir protect a todas las rutas
+    validations:
+      required: true
+
+  - type: textarea
+    id: aceptacion
+    attributes:
+      label: Criterios de aceptación
+      description: Cuándo se da por terminada. Cada criterio tiene que poder comprobarse
+      value: |
+        - [ ] 
+        - [ ] Hay un test que falla sin el cambio y pasa con él
+        - [ ] Semgrep y CodeQL no muestran alertas nuevas
+    validations:
+      required: true
+
+  - type: textarea
+    id: verificacion
+    attributes:
+      label: Cómo lo comprueba el pipeline
+      description: Test, regla de Semgrep o check que impide que vuelva
+      placeholder: "Test de test/seguridad.test.js y regla ruta-sin-protect de .semgrep/oxygen.yml"
+
+  - type: checkboxes
+    id: seguridad
+    attributes:
+      label: Antes de cerrar
+      options:
+        - label: La PR que lo corrige cita esta tarea (Cierra #N)
+        - label: La ha revisado otra persona del equipo
+        - label: La amenaza está marcada como Mitigated en Threat Dragon
