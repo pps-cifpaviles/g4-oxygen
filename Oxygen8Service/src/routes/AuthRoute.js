@@ -1,6 +1,8 @@
-const {
+/* Importar protect desde AuthService */ 
+  const {
     logout,
-    login
+    login,
+    protect
   } = require("../services/AuthService");
 
   const {
@@ -10,7 +12,8 @@ const {
   router = require("express").Router();
   
   router.post("/login", loginValidator, login);
-  router.post("/logout",  logout);
+  /* Añadir protect */
+  router.post("/logout", protect, logout);
   
   
   module.exports = router;
