@@ -1,0 +1,47 @@
+# .github/CODEOWNERS — reparto por roles de un grupo de cinco
+#
+# Cambia cada @usuario por el usuario de GitHub de quien tiene ese rol.
+# Reglas que conviene recordar:
+#  - Si varias líneas coinciden con un fichero, manda la ÚLTIMA.
+#    Por eso va de lo general a lo particular.
+#  - Con varios usuarios en una línea, basta la aprobación de UNO.
+#  - Nadie puede aprobar su propia PR: cada zona tiene dos responsables
+#    (el del rol y el scrum master) para que siempre haya quien revise.
+#  - Todos tienen que tener permiso Write en el repo.
+
+# ---------------------------------------------------------------- Por defecto
+# Lo que no encaje en ninguna zona lo revisa el scrum master.
+*                               @DanielGarciaMiyares353
+
+# --------------------------------------------------------------- Documentación
+# Cualquier Markdown del repo (README, LEEME, guías).
+*.md                            @guillermosobrino01 @DanielGarciaMiyares353
+/docs/                          @guillermosobrino01 @DanielGarciaMiyares353
+
+# -------------------------------------------------------------------- Frontend
+/Oxygen8/                       @victorcu396 @DanielGarciaMiyares353
+
+# --------------------------------------------------------------------- Backend
+/Oxygen8Service/                @Dieguen368 @DanielGarciaMiyares353
+
+# ------------------------------------------------------ Despliegue y seguridad
+/deploy/                        @izan95783 @DanielGarciaMiyares353
+/docker/                        @izan95783 @DanielGarciaMiyares353
+/compose.yaml                   @izan95783 @DanielGarciaMiyares353
+**/Dockerfile                   @izan95783 @DanielGarciaMiyares353
+/.gitleaks.toml                 @izan95783 @DanielGarciaMiyares353
+/.gitleaksignore                @izan95783 @DanielGarciaMiyares353
+/.semgrep/                      @izan95783 @DanielGarciaMiyares353
+/sonar-project.properties       @izan95783 @DanielGarciaMiyares353
+
+# ------------------------------------------------- Pipeline: con la profesora
+# Quien cambia un workflow puede leer los secretos del despliegue.
+/.github/workflows/             @izan95783 @cidinene
+
+# ------------------------------------------------ Proceso del equipo (scrum)
+# Plantillas de issue y de PR.
+/.github/ISSUE_TEMPLATE/        @DanielGarciaMiyares353 @guillermosobrino01
+/.github/pull_request_template.md  @DanielGarciaMiyares353 @guillermosobrino01
+
+# Este mismo fichero: si no, cualquiera podría quitarse de revisor.
+/.github/CODEOWNERS             @DanielGarciaMiyares353 @cidinene
