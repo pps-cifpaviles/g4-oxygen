@@ -74,19 +74,28 @@ exports.createActivity = asyncHandler( async (req, res, next) =>{
 
 
 
+/* Cambiar ActivityModel.findByIdAndUpdate(, el req.params.activityId y user: req.params.userId */ 
+/* DanielGarciaMiyares 20/12/2026 */
+
 // @desc    Update Activity 
 // @route   PUT "/user/:userId/updateactivity/:activityId"
 // @access  Private/user
 exports.updateActivity = asyncHandler(async (req, res, next) => {
   const transporte = await transportTypes.map(transport => transport == req.body.tipo_transporte);
-  const activity = await ActivityModel.findByIdAndUpdate(
-    req.params.activityId,
+  const activity = await ActivityModel.findOneAndUpdate(
+  
+  //findByIdAndUpdate(req.params.activityId,
+
+    { _id: req.params.activityId, user: req.user._id },
+
     {
           transportType: transporte ,   // "coche", "autobús", etc.
           distance: Number(req.body.distancia),
           unit: req.body.unidad,
           date: req.body.fecha,
-          user: req.params.userId
+          // user: req.params.userId
+
+          user: req.user._id
     },
     { new: true }
   );
@@ -96,16 +105,31 @@ exports.updateActivity = asyncHandler(async (req, res, next) => {
   res.status(200).json({ data: activity });
 });
 
+
+
+
+
+/* Cambiar Model.findByIdAndDelete y quitar la variable ${id} que no existe*/  
+/* DanielGarciaMiyares 20/12/2026 */
+
 // @desc    Delete Specific activity
 // @route   Del /user/:userId/deleteActivity/:activityId
 // @access  Private/user
 exports.deleteActivity = asyncHandler(async (req, res, next) => {
 
-    const document = await Model.findByIdAndDelete(req.params.activityId);
+    //const document = await Model.findByIdAndDelete(req.params.activityId);
+
+    const document = await ActivityModel.findOneAndDelete({
+      _id: req.params.activityId,
+      user: req.user._id
+    });
 
     if (!document) {
-      return next(new OxygenError(`No activity for this id ${id}`, 404));
+      //return next(new OxygenError(`No activity for this id ${id}`, 404));
+        return next(new OxygenError(`No activity for this id ${req.params.activityId}`, 404));
     }
     // se devuelve una respuesta sin datos
     res.status(204).send();
   });;
+
+

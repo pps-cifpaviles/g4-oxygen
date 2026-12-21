@@ -1,4 +1,9 @@
 
+/* Añadimos la constante jwt */
+/* DanielGarciaMiyares 20/12/2026 */
+const jwt = require("jsonwebtoken");
+
+
 const asyncHandler = require("express-async-handler");
 const bcrypt = require("bcryptjs");
 
@@ -26,6 +31,10 @@ exports.login = asyncHandler(async (req, res, next) => {
   }
 });
 
+
+// exports.protect hasta el 20/12/2026
+/******************************************************
+
 // @desc  make sure the user is logged in
 exports.protect = asyncHandler(async (req, res, next) => {
   const authValidator = new AuthValidator();
@@ -37,6 +46,48 @@ exports.protect = asyncHandler(async (req, res, next) => {
   req.user = currentUser;
   next();
 });
+
+
+****************************************************/
+
+/* Hacemos cambios en el exports.protect */
+/* DanielGarciaMiyares 20/12/2026 */
+
+exports.protect = asyncHandler(async (req, res, next) => {
+  const auth = req.headers.authorization || "";
+  const token = auth.startsWith("Bearer ") ? auth.slice(7) : null;
+  if (!token) return next(new OxygenError("No autenticado", 401));
+
+  const decoded = jwt.verify(token, process.env.JWT_SECRET_KEY);
+  const currentUser = await userModel
+    .findById(decoded.id || decoded.userId)
+    .select("-password");
+
+  if (!currentUser || currentUser.active === false) {
+    return next(new OxygenError("Usuario no válido o inactivo", 401));
+  }
+
+  req.user = currentUser;
+  next();
+});
+
+
+/* Creación del método exports.soloPropietario */
+/* DanielGarciaMiyares 20/12/2026 */
+
+exports.soloPropietario = (req, res, next) => {
+  if (
+    req.params.userId &&
+    req.params.userId.toString() !== req.user._id.toString()
+  ) {
+    return next(new OxygenError("No autorizado", 403));
+  }
+  next();
+};
+
+/* Fin Creación del método exports.soloPropietario */
+
+
 
 //desc  Authorization (User Permissions)
 exports.allowTo = (...roles) =>
