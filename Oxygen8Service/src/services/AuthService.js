@@ -13,7 +13,9 @@ const userModel = require("../models/UserModel");
 // @route   GET /api/auth/login
 // @access  Public
 exports.login = asyncHandler(async (req, res, next) => {
-  const user = await userModel.findOne({ username: req.body.username }).exec();
+  const user = await userModel.findOne({ username: req.body.username })
+	.select("+password")
+	.exec();
 
   if (!user || !bcrypt.compareSync(req.body.password, user.password)) {
     res.status(404).json({ errors:[new Error("Incorrect username or password ")]});
@@ -22,6 +24,8 @@ exports.login = asyncHandler(async (req, res, next) => {
     user.active=true;
     await user.save();
     const token = createToken(user._id);
+    const safeUser = user.toObject();
+    delete safeUser.password;
     res.status(200).json({ user: user,token:token });
   }
 });
